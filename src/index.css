@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-bg: #1d1d1d;
+  --color-text: #ffffff;
+  --color-muted: #7e7e83;
+  --color-panel: #c2c2c2;
+  --color-field: #f8f8fa;
+  --container: 1020px;
+  --page-padding: 120px;
+  --section-gap: 120px;
+  --font-main: 'Poppins', Arial, Helvetica, sans-serif;
+
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-family: var(--font-main);
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-bg);
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--color-bg);
+}
+
+body.menu-is-open {
+  overflow: hidden;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+svg {
+  display: block;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --page-padding: 72px;
+    --section-gap: 96px;
+  }
+}
+
+@media (max-width: 560px) {
+  :root {
+    --page-padding: 20px;
+    --section-gap: 80px;
+  }
+}
